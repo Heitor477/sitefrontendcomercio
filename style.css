@@ -1,0 +1,755 @@
+/* Variáveis de Cores e Fontes */
+:root {
+    --primary-color: #40E0D0; /* Azul Turquesa */
+    --secondary-color: #FF8C00; /* Laranja Vibrante */
+    --accent-color-1: #9370DB; /* Roxo Suave */
+    --accent-color-2: #FFD700; /* Amarelo Pastel */
+    --text-color: #333;
+    --light-text-color: #fff;
+    --bg-light: #f9f9f9;
+
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+/* Reset Básico e Box Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-light);
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header --- */
+.main-header {
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que os itens se quebrem em telas menores */
+}
+
+.logo h1 {
+    font-family: var(--font-heading);
+    font-size: 2.2em;
+    margin: 0;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap; /* Permite que os links se quebrem */
+    justify-content: center; /* Centraliza links em telas menores */
+}
+
+.main-nav ul li {
+    margin: 0 15px;
+}
+
+.main-nav ul li a {
+    color: var(--light-text-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    color: var(--secondary-color);
+}
+
+.header-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-link {
+    color: var(--light-text-color);
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+/* --- Botões --- */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--light-text-color);
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    
+}
+
+.btn-primary:hover {
+    background-color: darken(var(--secondary-color), 10%); /* Exemplo de escurecer, em CSS puro pode ser uma cor mais escura definida */
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: var(--accent-color-1);
+    color: var(--light-text-color);
+    padding: 8px 15px;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: darken(var(--accent-color-1), 10%);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: url('https://via.placeholder.com/1500x500/40E0D0/FFFFFF?text=Espaco+Criativo') no-repeat center center/cover;
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 100px 20px;
+    margin-bottom: 40px;
+}
+
+.hero-section h2 {
+    font-family: var(--font-heading);
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* --- Seções de Produtos/Conteúdo --- */
+section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+section h3 {
+    font-family: var(--font-heading);
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: var(--secondary-color);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsivo com auto-fit */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product-item {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+}
+
+.product-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.product-item h4 {
+    font-family: var(--font-heading);
+    font-size: 1.4em;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.product-item p {
+    font-size: 1.1em;
+    color: var(--secondary-color);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.marketing-call {
+    background-color: var(--accent-color-2);
+    color: var(--text-color);
+    padding: 60px 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.marketing-call h3 {
+    font-family: var(--font-heading);
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.marketing-call p {
+    font-size: 1.3em;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: var(--text-color);
+    color: var(--light-text-color);
+    padding: 40px 0 20px;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h4 {
+    font-family: var(--font-heading);
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li a {
+    color: var(--light-text-color);
+    text-decoration: none;
+    margin-bottom: 8px;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: var(--secondary-color);
+}
+
+.social-icons a {
+    color: var(--light-text-color);
+    font-size: 1.5em;
+    margin-right: 15px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* --- Páginas adicionais (Exemplo: Quem Somos) --- */
+.page-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-section h2 {
+    font-family: var(--font-heading);
+    font-size: 3em;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+.page-section p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 1.1em;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Formulários (geral) */
+form {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: var(--font-body);
+    font-size: 1em;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--secondary-color);
+    color: var(--light-text-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-group button:hover {
+    background-color: darken(var(--secondary-color), 10%);
+}
+
+/* Estilos para a página de carrinho (apenas o esqueleto) */
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cart-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+}
+
+.cart-item-details h4 {
+    margin-bottom: 5px;
+    font-family: var(--font-heading);
+    color: var(--text-color);
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-item-actions input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.cart-item-actions .remove-btn {
+    background-color: #dc3545; /* Cor vermelha para remover */
+    color: var(--light-text-color);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cart-item-actions .remove-btn:hover {
+    background-color: #c82333;
+}
+
+.cart-summary {
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    text-align: right;
+}
+
+.cart-summary p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.cart-summary .total {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+/* --- Responsividade (Breakpoints) --- */
+
+/* Menos de 550px (Mobile) */
+@media (max-width: 549px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .main-nav ul li {
+        margin: 0;
+    }
+
+    .hero-section {
+        padding: 60px 15px;
+    }
+
+    .hero-section h2 {
+        font-size: 2.2em;
+    }
+
+    .hero-section p {
+        font-size: 1em;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr; /* Uma coluna em telas muito pequenas */
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        margin-bottom: 20px;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+    }
+
+    .form-group button {
+        font-size: 1em;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    .cart-item img {
+        margin-bottom: 10px;
+    }
+    .cart-item-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Entre 550px e 1100px (Tablet) */
+@media (min-width: 550px) and (max-width: 1099px) {
+    .header-content {
+        justify-content: space-around;
+    }
+
+    .main-nav ul {
+        gap: 10px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Ajusta o tamanho mínimo */
+    }
+
+    .hero-section {
+        padding: 80px 20px;
+    }
+
+    .hero-section h2 {
+        font-size: 2.8em;
+    }
+
+    .footer-content {
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
+
+/* Acima de 1100px (Desktop) - Já configurado pelo layout padrão */
+@media (min-width: 1100px) {
+    /* Não são necessárias grandes mudanças, o layout padrão já se adapta */
+    .container {
+        padding: 0; /* Remove padding lateral em desktop para aproveitar a largura máxima */
+    }
+}
+
+/* Funções utilitárias (ex: darken - não é CSS puro, mas útil para simular) */
+/* Para usar 'darken' no CSS puro, você precisaria definir as cores mais escuras manualmente
+   ou usar um pré-processador como SASS/LESS. */
+/* Exemplo manual de como 'darken' seria no CSS:
+.btn-primary:hover {
+    background-color: #cc6600; // Um laranja um pouco mais escuro
+}
+.btn-secondary:hover {
+    background-color: #7a5bb0; // Um roxo um pouco mais escuro
+}
+*/
+
+/* --- ESTILOS ADICIONAIS PARA AS NOVAS PÁGINAS --- */
+
+/* Estilos para a página de produtos */
+.product-page-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.sidebar h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group h4 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.filter-group ul {
+    list-style: none;
+}
+
+.filter-group ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    display: block;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.filter-group ul li a:hover {
+    color: var(--secondary-color);
+}
+
+.main-products-content {
+    flex-grow: 1;
+}
+
+/* Estilos para a página de busca */
+.search-bar-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.search-bar-section h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: var(--font-body);
+    font-size: 1em;
+}
+
+.search-button {
+    padding: 12px 20px;
+}
+
+.search-results-info {
+    font-size: 1em;
+    color: #666;
+}
+
+/* Estilos para a página de Minha Conta (login e cadastro) */
+.account-page {
+    padding: 60px 20px;
+}
+
+.account-forms-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap; /* Permite que os formulários se quebrem em telas menores */
+}
+
+.account-form {
+    flex: 1;
+    max-width: 450px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.account-form h2 {
+    font-family: var(--font-heading);
+    font-size: 2em;
+    margin-bottom: 25px;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.forgot-password-link {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password-link:hover {
+    color: var(--secondary-color);
+}
+
+
+/* --- RESPONSIVIDADE ADICIONAL --- */
+
+/* Menos de 550px (Mobile) */
+@media (max-width: 549px) {
+    .product-page-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .search-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-button {
+        width: 100%;
+    }
+    
+    .account-forms-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .account-form {
+        max-width: 100%;
+    }
+}
+
+/* Entre 550px e 1100px (Tablet) */
+@media (min-width: 550px) and (max-width: 1099px) {
+    .product-page-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: space-between;
+    }
+    
+    .sidebar h3 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .filter-group {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .account-forms-container {
+        justify-content: space-between;
+        gap: 20px;
+    }
+}

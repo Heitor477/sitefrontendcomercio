@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta - Colorindo Ideias</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+</head><body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Colorindo Ideias</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="quem-somos.html">Quem Somos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="busca.html">Busca</a></li>
+                    <li><a href="cadastro.html">Minha Conta</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="busca.html" class="icon-link">🔍</a>
+                <a href="carrinho.html" class="icon-link">🛒</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section account-page">
+            <div class="container account-forms-container">
+                <div class="account-form">
+                    <h2>Entrar na Minha Conta</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="email-login">E-mail:</label>
+                            <input type="email" id="email-login" name="email" placeholder="seu-email@exemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senha-login">Senha:</label>
+                            <input type="password" id="senha-login" name="senha" placeholder="********" required>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit">Entrar</button>
+                        </div>
+                        <div class="form-group">
+                            <a href="#" class="forgot-password-link">Esqueceu sua senha?</a>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="account-form">
+                    <h2>Criar Nova Conta</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="nome-cadastro">Nome Completo:</label>
+                            <input type="text" id="nome-cadastro" name="nome" placeholder="Seu Nome Completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email-cadastro">E-mail:</label>
+                            <input type="email" id="email-cadastro" name="email" placeholder="seu-email@exemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senha-cadastro">Senha:</label>
+                            <input type="password" id="senha-cadastro" name="senha" placeholder="Crie uma senha segura" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirma-senha">Confirmar Senha:</label>
+                            <input type="password" id="confirma-senha" name="confirma-senha" placeholder="Repita a senha" required>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit">Cadastrar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-section about">
+                <h4>Colorindo Ideias</h4>
+                <p>Sua loja online de papelaria criativa e materiais de arte para inspirar sua imaginação.</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Serviço</a></li>
+                </ul>
+            </div>
+            <div class="footer-section social">
+                <h4>Siga-nos</h4>
+                <div class="social-icons">
+                    <a href="#" class="icon-link">F</a>
+                    <a href="#" class="icon-link">I</a>
+                    <a href="#" class="icon-link">X</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Colorindo Ideias. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
